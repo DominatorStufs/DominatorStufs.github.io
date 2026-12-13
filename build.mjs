@@ -1,0 +1,5 @@
+import { mkdir, copyFile } from 'node:fs/promises';
+import { build } from 'esbuild';
+await mkdir('public', { recursive: true });
+for (const file of ['index.html', 'work.html', 'about.html', 'skills.html', 'contact.html', 'github.html', 'style.css', 'script.js', 'github.js', 'repos.json', 'profile.json']) await copyFile(file, `public/${file}`);
+await build({ entryPoints: ['scene.js'], bundle: true, minify: true, outfile: 'public/scene.bundle.js', target: ['es2020'] });

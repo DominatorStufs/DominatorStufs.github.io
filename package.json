@@ -1,0 +1,28 @@
+{
+  "name": "dominatorstufs.github.io",
+  "version": "1.0.0",
+  "description": "A responsive black-and-red portfolio for GitHub Pages. The animated wireframe uses a small Rust motion kernel compiled to WebAssembly, with a JavaScript fallback so the site also works when opened locally or if WebAssembly is unavailable. Reduced-motion preferences are respected.",
+  "main": "script.js",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "npm run build && python3 -m http.server 8000 --bind 0.0.0.0 --directory public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DominatorStufs/DominatorStufs.github.io.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/DominatorStufs/DominatorStufs.github.io/issues"
+  },
+  "homepage": "https://github.com/DominatorStufs/DominatorStufs.github.io#readme",
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  },
+  "private": true
+}

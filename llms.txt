@@ -1,21 +1,38 @@
-# DominatorStufs Portfolio
+# DominatorStufs
 
-> Personal portfolio of DominatorStufs, a creator from Delhi, India who builds Android apps, music tools, web experiments, and open-source projects. This site presents his projects, skills, GitHub activity, and contact details.
+> Official portfolio of DominatorStufs, a creator from Delhi, India who builds Android apps, music software, web experiences, and open-source tools. This site is the source of truth for his projects, skills, GitHub activity, and contact details.
+
+## Key facts
+
+- Handle: DominatorStufs
+- Based in: Delhi, India
+- What he does: Android development, music apps, web projects, and open source
+- Main stack: Kotlin, Java, JavaScript, Python, Next.js, GitHub Actions, UI/UX
+- All work is open source at: https://github.com/DominatorStufs
 
 ## Pages
 
-- [Home](https://dominatorstufs.github.io/index.html): Hero and entry point — apps, music, and open source from Delhi
-- [Work](https://dominatorstufs.github.io/work.html): Featured projects and a live archive of public GitHub repositories
+- [Home](https://dominatorstufs.github.io/): Entry point — apps, music, and open source from Delhi
+- [Work](https://dominatorstufs.github.io/work.html): Featured projects plus a live archive of public GitHub repositories
 - [About](https://dominatorstufs.github.io/about.html): Introduction, background, and skill pills
 - [Skills](https://dominatorstufs.github.io/skills.html): Toolkit, design approach, and four-step process
 - [GitHub](https://dominatorstufs.github.io/github.html): Public profile stats, milestones, and language breakdown
-- [Contact](https://dominatorstufs.github.io/contact.html): How to reach out
+- [Contact](https://dominatorstufs.github.io/contact.html): How to get in touch
 
 ## Featured projects
 
 - [DollBloom](https://github.com/DominatorStufs/DollBloom): Android music player with YouTube Music support
 - [DominatorMusicDesktop](https://github.com/DominatorStufs/DominatorMusicDesktop): Responsive web music experience built with Next.js
 
+## Skills
+
+Android, Kotlin, Java, JavaScript, Python, Next.js, GitHub Actions, UI/UX
+
 ## Profiles
 
-- [GitHub](https://github.com/DominatorStufs): All public repositories and activity
+- GitHub: https://github.com/DominatorStufs
+
+## Notes
+
+- GitHub statistics on the site load live from the GitHub API, with a saved snapshot as fallback when the API is unavailable.
+- Sitemap: https://dominatorstufs.github.io/sitemap.xml

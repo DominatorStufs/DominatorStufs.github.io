@@ -12,18 +12,18 @@
     const originals = repos.filter(repo => !repo.fork).length;
     source.textContent = live ? 'Live public data from GitHub.' : 'Showing saved public data (snapshot).';
     stats.replaceChildren();
-    [[profile.public_repos, 'PUBLIC REPOSITORIES', '📦'], [totalStars, 'REPOSITORY STARS', '⭐'], [profile.followers, 'FOLLOWERS', '👥'], [profile.following, 'FOLLOWING', '🤝']].forEach(([value, label, icon]) => {
-      const card = element('div', 'stat-card', ''); card.append(element('span', 'stat-icon', icon), element('strong', 'stat-value', Number(value || 0).toLocaleString()), element('span', 'stat-label', label)); stats.append(card);
+    [[profile.public_repos, 'Public repositories'], [totalStars, 'Repository stars'], [profile.followers, 'Followers'], [profile.following, 'Following']].forEach(([value, label]) => {
+      const card = element('div', 'stat-card', ''); card.append(element('strong', 'stat-value', Number(value || 0).toLocaleString()), element('span', 'stat-label', label)); stats.append(card);
     });
     const milestones = [
-      { icon: '🚀', title: 'First launch', detail: 'Published a public repository', unlocked: repos.length >= 1 },
-      { icon: '🛠️', title: 'Builder', detail: '10 public repositories', unlocked: Number(profile.public_repos) >= 10 },
-      { icon: '🌟', title: 'Star collector', detail: '10 stars across public repositories', unlocked: totalStars >= 10 },
-      { icon: '🤝', title: 'Community', detail: '10 GitHub followers', unlocked: Number(profile.followers) >= 10 },
-      { icon: '🌱', title: 'Making things', detail: '5 repositories that are not marked as forks', unlocked: originals >= 5 },
-      { icon: '🎵', title: 'Music maker', detail: 'A public DollBloom repository', unlocked: repos.some(repo => repo.name.toLowerCase() === 'dollbloom') }
+      { title: 'First launch', detail: 'Published a public repository', unlocked: repos.length >= 1 },
+      { title: 'Builder', detail: '10 public repositories', unlocked: Number(profile.public_repos) >= 10 },
+      { title: 'Star collector', detail: '10 stars across public repositories', unlocked: totalStars >= 10 },
+      { title: 'Community', detail: '10 GitHub followers', unlocked: Number(profile.followers) >= 10 },
+      { title: 'Making things', detail: '5 repositories that are not marked as forks', unlocked: originals >= 5 },
+      { title: 'Music maker', detail: 'A public DollBloom repository', unlocked: repos.some(repo => repo.name.toLowerCase() === 'dollbloom') }
     ];
-    trophies.replaceChildren(); milestones.forEach(item => { const card = element('article', `trophy-card${item.unlocked ? '' : ' locked'}`, ''); card.append(element('span', 'trophy-icon', item.icon), element('span', 'trophy-status', item.unlocked ? 'UNLOCKED ✦' : 'IN PROGRESS'), element('h3', '', item.title), element('p', '', item.detail)); trophies.append(card); });
+    trophies.replaceChildren(); milestones.forEach(item => { const card = element('article', `trophy-card${item.unlocked ? '' : ' locked'}`, ''); card.append(element('span', 'trophy-status', item.unlocked ? 'Unlocked' : 'In progress'), element('h3', '', item.title), element('p', '', item.detail)); trophies.append(card); });
     const counts = new Map(); repos.forEach(repo => { if (repo.language) counts.set(repo.language, (counts.get(repo.language) || 0) + 1); });
     const sorted = [...counts].sort((a, b) => b[1] - a[1]); languages.replaceChildren();
     if (!sorted.length) languages.append(element('p', 'repo-message', 'No primary languages reported yet.'));

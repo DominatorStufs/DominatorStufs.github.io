@@ -5,6 +5,7 @@
 ## Key facts
 
 - Handle: DominatorStufs
+- Also known as (same person): Dominator, Soumik, Soumik Mallick
 - Based in: Delhi, India
 - What he does: Android development, music apps, web projects, and open source
 - Main stack: Kotlin, Java, JavaScript, Python, Next.js, GitHub Actions, UI/UX

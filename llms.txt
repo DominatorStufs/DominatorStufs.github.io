@@ -13,12 +13,12 @@
 
 ## Pages
 
-- [Home](https://dominatorstufs.github.io/): Entry point — apps, music, and open source from Delhi
-- [Work](https://dominatorstufs.github.io/work.html): Featured projects plus a live archive of public GitHub repositories
-- [About](https://dominatorstufs.github.io/about.html): Introduction, background, and skill pills
-- [Skills](https://dominatorstufs.github.io/skills.html): Toolkit, design approach, and four-step process
-- [GitHub](https://dominatorstufs.github.io/github.html): Public profile stats, milestones, and language breakdown
-- [Contact](https://dominatorstufs.github.io/contact.html): How to get in touch
+- [Home](https://dominatorstufs.is-a.dev/): Entry point — apps, music, and open source from Delhi
+- [Work](https://dominatorstufs.is-a.dev/work.html): Featured projects plus a live archive of public GitHub repositories
+- [About](https://dominatorstufs.is-a.dev/about.html): Introduction, background, and skill pills
+- [Skills](https://dominatorstufs.is-a.dev/skills.html): Toolkit, design approach, and four-step process
+- [GitHub](https://dominatorstufs.is-a.dev/github.html): Public profile stats, milestones, and language breakdown
+- [Contact](https://dominatorstufs.is-a.dev/contact.html): How to get in touch
 
 ## Featured projects
 
@@ -36,4 +36,4 @@ Android, Kotlin, Java, JavaScript, Python, Next.js, GitHub Actions, UI/UX
 ## Notes
 
 - GitHub statistics on the site load live from the GitHub API, with a saved snapshot as fallback when the API is unavailable.
-- Sitemap: https://dominatorstufs.github.io/sitemap.xml
+- Sitemap: https://dominatorstufs.is-a.dev/sitemap.xml
